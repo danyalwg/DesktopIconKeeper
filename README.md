@@ -1,4 +1,4 @@
-# Desktop Icon Keeper
+# DesktopIconKeeper
 
 **Keep selected desktop icons in familiar places and sort the rest on Windows.** This is a tray application. Its controls live beside the system clock.
 
